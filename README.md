@@ -7,8 +7,7 @@ ASP.NET Core 10 Web API with JWT auth, EF Core (Code First) and SQL Server.
 2. Install EF tool once: `dotnet tool install --global dotnet-ef`
 3. Create the database:
    ```
-   dotnet ef migrations add InitialCreate
-   dotnet ef database update
+dotnet ef database update
    ```
 4. `dotnet run`, then open `/swagger`.
 
