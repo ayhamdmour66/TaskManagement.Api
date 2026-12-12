@@ -1,6 +1,6 @@
 # Task Management API
 
-ASP.NET Core 8 Web API with JWT auth, EF Core (Code First) and SQL Server.
+ASP.NET Core 10 Web API with JWT auth, EF Core (Code First) and SQL Server.
 
 ## Run
 1. Edit `ConnectionStrings:DefaultConnection` and `Jwt:Key` in `appsettings.json`.
